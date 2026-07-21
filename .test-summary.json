@@ -1,0 +1,5 @@
+{
+  "total": 7,
+  "passing": 7,
+  "spec_files": ["tests/fadeguard.spec.ts"]
+}
