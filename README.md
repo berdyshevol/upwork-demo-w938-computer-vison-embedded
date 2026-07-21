@@ -1,5 +1,10 @@
 # FadeGuard — Vision Haircut Region Tracker (Web Demo)
 
+## Live demo
+
+https://upwork-demo-w938-computer-vison-emb.vercel.app
+
+
 A browser-only proof of the Milestone 2 computer-vision pipeline for the FadeGuard automated
 haircut project: detect head landmarks from a live webcam with MediaPipe FaceLandmarker
 (client-side WASM, no server round-trip), derive a head-anchored "hairline" boundary from
